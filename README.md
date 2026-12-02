@@ -29,3 +29,10 @@ Each video is one block in the page:
     <div class="vid"><div class="thumb">…</div><div><b>Magic ring</b> … <span class="soon">…</span></div></div>
 Upload the video (for example to YouTube as unlisted, or Instagram), then wrap the block in
 <a href="VIDEO-LINK"> … </a> and delete the <span class="soon"> line.
+
+## To do
+- Record my own videos for every technique. Magic ring and Colour change link to someone else's
+  video for now (Treasurie and Crochet Guru on YouTube); swap in my own link when it's ready.
+- Toy-specific videos are hidden with HTML comments (<!-- toy-specific, hidden for now: … -->):
+  Robin's tail colourwork, Oliver's bib and straps, Jack's pumpkin segments (EN and SL pages).
+  To show one again, delete the comment wrapper around its block.
